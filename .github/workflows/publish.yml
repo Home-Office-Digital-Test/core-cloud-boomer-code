@@ -9,7 +9,7 @@ jobs:
       run:
         working-directory: ./
     steps:
-      - uses: plengauer/opentelemetry-github/actions/instrument/job@215271fe54efbdffbece78b02493f7ecd73678f8 # v5.50.0
+      - uses: plengauer/Thoth/actions/instrument/job@215271fe54efbdffbece78b02493f7ecd73678f8 # v5.50.0
         with:
           secrets_to_redact: '["${{ github.token }}","${{secrets.NPM_TOKEN}}"]'
         env:
